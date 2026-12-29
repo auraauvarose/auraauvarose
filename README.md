@@ -1,24 +1,14 @@
-<div align="center">
-  <img width="100%" height="280" src="Desain tanpa judul (6).png" alt="Header" 
-    style="object-fit: cover; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.1); margin-bottom: 0;" />
-  <br>
-  <br>
-  <br>
-  <p style="font-family: 'Segoe UI', sans-serif; 
-    color: #b0b0b0; 
-    font-size: 1rem; 
-    font-weight: 300; 
-    letter-spacing: 0.08em; 
-    margin-bottom: 0.5rem;">
-  </p>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="aurose-dark.svg">
+  <img src="aurose-light.svg" alt="AUROSE and a cat, both made of small running text" width="100%">
+</picture>
 
+Hi, I'm Aurose. I build Discord bots, web apps and small Minecraft things. I love cats.
 
-<!-- <img align="right" height="240" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmpuNGx3OWpnejdhaXN2eXF6cmd2NTdzd3JmZzZ4bTJ2dTZibXgyeSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/Iblji4Y9OYEqaAgqOL/giphy.gif" alt="Coding" />
+**Hana** is my Discord bot: music, voice and chat, written in Python.
 
-<img align="right" height="240" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bmpuNGx3OWpnejdhaXN2eXF6cmd2NTdzd3JmZzZ4bTJ2dTZibXgyeSZlcD12MV9zdGlja2Vyc19yZWxhdGVkJmN0PXM/82V3vuJpj6jRlVeZjU/giphy.gif" alt="Coding" />
+**Hana Web** is the 3D page and admin panel for the bot. TypeScript.
 
-<img align="right" height="240" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWNhM3czN3FqenZ4MHAxM3plaXlmenV3YnQwZ3lybDNwbXMzZW1odyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/UpK6KdTJGG9eB4N2OF/giphy.gif" alt="Coding" /> -->
+**mcserver-web** is a dashboard for my Minecraft server. React + TypeScript.
 
-
-
+[auraauvarose.my.id](https://auraauvarose.my.id/) · [hana.auraauvarose.my.id](https://hana.auraauvarose.my.id/) · [mcserver.auraauvarose.my.id](https://mcserver.auraauvarose.my.id/)
